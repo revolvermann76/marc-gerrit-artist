@@ -8,6 +8,7 @@ price: 175
 ground: Leinwand
 technique: Ölfarbe
 year: 2026
+sold: true
 tags:
  - Tier
  - Vogel

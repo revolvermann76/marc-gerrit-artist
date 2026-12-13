@@ -4,10 +4,11 @@ layout: artwork.njk
 date: 2026-09-28
 image: eris.jpg
 dimensions: Unbekannt
-price: 225
+price: 230
 ground: Leinwand
 technique: Ölfarbe
 year: 2026
+sold: true
 tags:
  - Fantasy
  - Stillleben

@@ -4,10 +4,11 @@ layout: artwork.njk
 date: 2026-12-08
 image: halsbanddrossel.jpg
 dimensions: 30 x 30cm
-price: 80
+price: 120
 ground: Leinwand
 technique: Acrylfarbe
 year: 2026
+sold: true
 tags:
  - Vogel
  - Tier
