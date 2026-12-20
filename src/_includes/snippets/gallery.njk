@@ -5,7 +5,7 @@
 </div>
 <div class="gallery">
 {% for work in collections.artworks %}
-<a href="{{ work.url | url }}" data-tags="{{ work.data.tags | join: ',' }}">
+<a href="{{ work.url | url }}" data-tags="{{ work.data.tags | join: ',' }}" data-sold="{% if work.data.sold %}true{% else %}false{% endif %}">
     <span class="thumb">
         <img src="{{ '/thumbnails/' | append: work.data.image | url }}" alt="{{ work.data.title }}"/>
     </span>
