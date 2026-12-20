@@ -8,6 +8,7 @@ price: 80
 ground: Leinwand auf Karton
 technique: Acrylfarbe
 year: 2026
+sold: true
 tags:
  - Tier
 ---
